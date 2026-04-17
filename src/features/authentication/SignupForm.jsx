@@ -3,13 +3,13 @@ import Button from "../../ui/Button";
 import Form from "../../ui/Form";
 import FormRow from "../../ui/FormRow";
 import Input from "../../ui/Input";
-import { useSignUp } from "./useSignUp";
+import { useSignup } from "./useSignup";
 
 // Email regex: /\S+@\S+\.\S+/
 
 function SignupForm() {
   const { register, formState, getValues, handleSubmit, reset } = useForm();
-  const { signUp, isLoading } = useSignUp();
+  const { signUp, isLoading } = useSignup();
   const { errors } = formState;
 
   function onSubmit({ fullName, email, password }) {
